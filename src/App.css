@@ -1,0 +1,160 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.tic-tac-game-container {
+  background-color: black;
+  padding: 20px;
+  color: white;
+  #players {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: space-between;
+
+    #players.highlight-players li.active {
+      border-color: yellow;
+
+      li.player {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        span.player-info {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+          color: yellowgreen;
+
+          input,
+          span.name {
+            background-color: transparent;
+            border: none;
+            text-align: center;
+            max-width: 100px;
+            padding: 10px;
+            text-transform: uppercase;
+          }
+          span.symbol {
+            color: white;
+          }
+          input {
+            color: yellowgreen;
+            background-color: #2e2a2a;
+          }
+        }
+        button {
+          background-color: transparent;
+          border: none;
+          color: yellowgreen;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+.game-header {
+  text-align: center;
+}
+
+/* .player {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: white;
+  width:50%;
+}
+.player > * {
+  min-width: 0;
+}
+.player li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: center;
+  border: 2px solid white;
+  padding: 6px 12px;
+  width: auto;
+  max-width: 260px; 
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 6px;
+  color: aliceblue;
+}
+.player input[type="text"] {
+  width: 100%;
+  min-width: 0; 
+  box-sizing: border-box;
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  outline: none;
+}
+.player button {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.player-name,
+.input-player-name {
+  margin-right: 10px;
+  color: white;
+}
+.edit-player-info {
+  margin-left: 0;
+}
+
+.player-info {
+  color: azure;
+} */
+
+#tic-tac-toe-game-board {
+  margin: 30px 0px;
+  ol {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+    padding: 0px;
+    li {
+      list-style: none;
+      display: flex;
+      ol {
+        display: flex;
+        gap: 30px;
+        li {
+          list-style-type: none;
+          display: flex;
+          button {
+            width: 100px;
+            height: 100px;
+            font-size: 64px;
+            cursor: pointer;
+            font-weight: bold;
+            background-color: #444;
+            color: white;
+            border: 1px solid #444;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+        }
+      }
+    }
+  }
+}

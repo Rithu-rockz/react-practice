@@ -1,0 +1,95 @@
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.concept-section ul {
+  display: flex;
+  flex-direction: row;
+  margin: 15px;
+  padding: 5px;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.concept-classification {
+  list-style-type: none;
+  flex: 1 1 0; /* grow/shrink equally, equal width */
+  min-width: 0; /* prevents overflow with long content */
+  box-sizing: border-box;
+  padding: 3px;
+  gap: 5px;
+  margin: 5px;
+}
+
+.concept-section {
+  border: 1px solid black;
+}
+
+.concept-classification img {
+  width: 75px;
+  height: 75px;
+  margin-bottom: 0;
+}
+.tab-section {
+  text-align: left !important;
+}
+
+.tab-section h2 {
+  margin-left: 0px;
+}
+
+.tab-button buttons {
+  display: flex;
+  list-style-type: none;
+  flex-direction: row;
+  gap: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: white;
+  border-radius: 4px;
+  margin-left: 0px;
+
+  /* new/changed rules to left-align buttons */
+  /* take full row so flex-start positions at left edge */
+  justify-content: flex-start;
+}
+
+.tab-content {
+  border: 1px solid black;
+  margin: 5px;
+  padding: 5px;
+}
+
+.tab-content h1 {
+  margin: 0;
+}
+
+.tab-content pre {
+  background-color: #f4f4f4;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.tab-button button.active {
+  background-color: #0078d4; /* chosen accent color */
+  color: #fff;
+}
